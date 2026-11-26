@@ -1,6 +1,6 @@
 import { defineStore } from 'pinia';
 import { ref } from 'vue';
-import { CommandName, CommandResult, createOrquestacionDeSagaConCorrutinasEnKotlinSpringBootClient, OrquestacionDeSagaConCorrutinasEnKotlinSpringBootClient } from '../api/orquestacion-de-saga-con-corrutinas-en-kotlin-spring-boot-client';
+import { CommandName, CommandResult, createOrquestacionDeSagaConCorrutinasEnKotlinSpringBootClient, OrquestacionDeSagaConCorrutinasEnKotlinSpringBootClient, OrquestacionDeSagaConCorrutinasEnKotlinSpringBootItem } from '../api/orquestacion-de-saga-con-corrutinas-en-kotlin-spring-boot-client';
 
 let client: OrquestacionDeSagaConCorrutinasEnKotlinSpringBootClient = createOrquestacionDeSagaConCorrutinasEnKotlinSpringBootClient({ baseUrl: import.meta.env.VITE_API_URL ?? '' });
 
@@ -11,8 +11,22 @@ export function setOrquestacionDeSagaConCorrutinasEnKotlinSpringBootClient(next:
 
 export const useOrquestacionDeSagaConCorrutinasEnKotlinSpringBootStore = defineStore('orquestacionDeSagaConCorrutinasEnKotlinSpringBoot', () => {
   const events = ref<CommandResult[]>([]);
+  const items = ref<OrquestacionDeSagaConCorrutinasEnKotlinSpringBootItem[]>([]);
+  const total = ref(0);
   const loading = ref(false);
   const error = ref<string | null>(null);
+
+  /** Reads the tenant's Orquestación de Saga con Corrutinas en Kotlin Spring Boot aggregates (the List query). */
+  async function load(filters: Record<string, string> = {}): Promise<void> {
+    error.value = null;
+    try {
+      const page = await client.list(filters);
+      items.value = page.items;
+      total.value = page.total;
+    } catch (err) {
+      error.value = err instanceof Error ? err.message : 'Request failed';
+    }
+  }
 
   async function execute(id: string, command: CommandName, payload?: Record<string, unknown>): Promise<void> {
     loading.value = true;
@@ -26,5 +40,5 @@ export const useOrquestacionDeSagaConCorrutinasEnKotlinSpringBootStore = defineS
     }
   }
 
-  return { events, loading, error, execute };
+  return { events, items, total, loading, error, load, execute };
 });
