@@ -1,13 +1,13 @@
 {
   "version": "2",
-  "cliVersion": "3.5.0",
+  "cliVersion": "3.6.0",
   "features": {
     "features/kotlin_saga_coroutines.feature": {
       "checksum": "3900f0e4788eebf7e1e867adea5e01de2a0a604d41485b58e82f63d518ecd0f8",
       "contracts": {
         "contracts/kotlin-saga-coroutines/ADR-OrquestacionDeSagaConCorrutinasEnKotlinSpringBoot.md": "fe1bca171aff565ac5c85f54329b5e584a2efbec5328e455b5f0f3c388b14d30",
-        "contracts/kotlin-saga-coroutines/openapi.json": "4b6610bfb121ece87ab3e0b71cfce9761834098a6d2a4d3fb7424a752b62137f",
-        "openapi.json": "cd6fd1bc37279f69cb6cee5f0e0198c3c3b75941848f52f6f74026cef60b1222",
+        "contracts/kotlin-saga-coroutines/openapi.json": "01804488e10bddf8262ae8e227f19d419bdc083a9cec8f9f2e7b25e7c0fe1a8b",
+        "openapi.json": "9e3077e466519a8f2c57cb6c99b0ca513d6e3f020cfdf022272179f822e88e38",
         "contracts/kotlin-saga-coroutines/asyncapi.json": "ea88f5296847815b4cf8b9f9f07c5b233c721fbfa120b2768e42310c920df135",
         "asyncapi.json": "c1a212da545f1d491a7829895167e503e54b53f9baf29998c5fb1fe621ea71c4",
         "orquestaciondesagaconcorrutinasenkotlinspringboot.contract.kt": "8cffa15ab20bc094e5316a66d6c0a8752b460120b180185ad60a6516cc2c6d5c"
@@ -25,9 +25,9 @@
     {
       "filePath": ".env.example",
       "type": "config",
-      "checksum": "e49beb65e3a990ac6bbfa1972959c467cd5f202e5b9ce62fee45002095ebffb7",
+      "checksum": "b29b795165d21be53de33a5b025e4f6666c11fdcafc8464e2f8a49ac6bb7fc60",
       "feature": "features/kotlin_saga_coroutines.feature",
-      "generatedAt": "2026-11-03T13:48:43.083Z"
+      "generatedAt": "2026-11-28T09:47:22.732Z"
     },
     {
       "filePath": "ADR-001-architecture-decisions.md",
@@ -67,9 +67,9 @@
     {
       "filePath": "contracts/kotlin-saga-coroutines/openapi.json",
       "type": "openapi",
-      "checksum": "4b6610bfb121ece87ab3e0b71cfce9761834098a6d2a4d3fb7424a752b62137f",
+      "checksum": "01804488e10bddf8262ae8e227f19d419bdc083a9cec8f9f2e7b25e7c0fe1a8b",
       "feature": "features/kotlin_saga_coroutines.feature",
-      "generatedAt": "2026-10-25T05:16:53.563Z"
+      "generatedAt": "2026-11-28T09:47:22.732Z"
     },
     {
       "filePath": "docker-compose.yml",
@@ -200,9 +200,9 @@
     {
       "filePath": "openapi.json",
       "type": "openapi",
-      "checksum": "cd6fd1bc37279f69cb6cee5f0e0198c3c3b75941848f52f6f74026cef60b1222",
+      "checksum": "9e3077e466519a8f2c57cb6c99b0ca513d6e3f020cfdf022272179f822e88e38",
       "feature": "features/kotlin_saga_coroutines.feature",
-      "generatedAt": "2026-10-25T05:16:53.563Z"
+      "generatedAt": "2026-11-28T09:47:22.732Z"
     },
     {
       "filePath": "orquestaciondesagaconcorrutinasenkotlinspringboot.contract.kt",
@@ -247,6 +247,13 @@
       "generatedAt": "2026-10-25T05:16:53.563Z"
     },
     {
+      "filePath": "src/main/java/com/example/transactionalsystemkotlinvue/api/ContractExceptionHandlers.java",
+      "type": "test",
+      "checksum": "09d5ab4fb8d26df23becbccb2b414a6fb886538212ffb3d23a33b7842d5ede55",
+      "feature": "features/kotlin_saga_coroutines.feature",
+      "generatedAt": "2026-11-28T09:47:22.732Z"
+    },
+    {
       "filePath": "src/main/java/com/example/transactionalsystemkotlinvue/api/HealthController.java",
       "type": "test",
       "checksum": "1bf7dcdb87982c1b416523a6661e938bcbb4e97b304f5d386a1107bf39d5fc33",
@@ -256,23 +263,30 @@
     {
       "filePath": "src/main/java/com/example/transactionalsystemkotlinvue/api/OrquestacionDeSagaConCorrutinasEnKotlinSpringBootController.java",
       "type": "test",
-      "checksum": "faa1149638927a6cea10cd539cbe878ec210687385e83b575a464e9e825c1225",
+      "checksum": "f74449bcf343344476b5c895e5ccdd1f00c187f24dc0da342277bffdd31daa57",
       "feature": "features/kotlin_saga_coroutines.feature",
-      "generatedAt": "2026-11-26T12:42:32.145Z"
+      "generatedAt": "2026-11-28T09:47:22.732Z"
+    },
+    {
+      "filePath": "src/main/java/com/example/transactionalsystemkotlinvue/api/Problems.java",
+      "type": "test",
+      "checksum": "64ff9c0deb47f8b87955055c76c2c3ca499d12115845285a02fc90f2f97ee714",
+      "feature": "features/kotlin_saga_coroutines.feature",
+      "generatedAt": "2026-11-28T09:47:22.732Z"
     },
     {
       "filePath": "src/main/java/com/example/transactionalsystemkotlinvue/auth/JwtTenantFilter.java",
       "type": "test",
-      "checksum": "01e3111c1bc5e4bf7d5735ecca0c672af5e4ea481c18ecc7efc6ed5ce1c83739",
+      "checksum": "05c6625b4b55cc4521ea3b873c5e0b3aeae9d828c6700b5a040aa0fa5ac3bd23",
       "feature": "features/kotlin_saga_coroutines.feature",
-      "generatedAt": "2026-10-25T05:16:53.563Z"
+      "generatedAt": "2026-11-28T09:47:22.732Z"
     },
     {
       "filePath": "src/main/java/com/example/transactionalsystemkotlinvue/infrastructure/telemetry/OpenTelemetryConfig.java",
       "type": "test",
-      "checksum": "ab8581d5961892d0f3a39754413bb742ca6b6fcd8bcb557e5758887cee5d3286",
+      "checksum": "ff3ae03a11ba5bf77f6144b918578e1dd06277a313f7d61ecc830ea90decb9f8",
       "feature": "features/kotlin_saga_coroutines.feature",
-      "generatedAt": "2026-10-25T05:16:53.563Z"
+      "generatedAt": "2026-11-28T09:47:22.732Z"
     },
     {
       "filePath": "src/main/java/com/example/transactionalsystemkotlinvue/runtime/AccountService.java",
@@ -298,9 +312,9 @@
     {
       "filePath": "src/main/java/com/example/transactionalsystemkotlinvue/runtime/CommandService.java",
       "type": "test",
-      "checksum": "903f1c25ced70938f174b1db987e3e2b85de3105a075e9b4886fcd505db328e0",
+      "checksum": "b4ac9eb97c7ce7d27bc1651bafa52aa2e0b816276e1e586be46d5a32bff9c6d5",
       "feature": "features/kotlin_saga_coroutines.feature",
-      "generatedAt": "2026-11-26T12:42:32.145Z"
+      "generatedAt": "2026-11-28T09:47:22.732Z"
     },
     {
       "filePath": "src/main/java/com/example/transactionalsystemkotlinvue/runtime/ConnectionFactory.java",
@@ -312,9 +326,9 @@
     {
       "filePath": "src/main/java/com/example/transactionalsystemkotlinvue/runtime/Contracts.java",
       "type": "test",
-      "checksum": "ea8f02f5e67d49cbce6d0f221f79141246d17fbec57d982430b82ffe15b2c6dd",
+      "checksum": "a339238770f42520777929de62ce7ed3851284ad6b3b31f2848d55f442a8f2b2",
       "feature": "features/kotlin_saga_coroutines.feature",
-      "generatedAt": "2026-11-26T12:42:32.145Z"
+      "generatedAt": "2026-11-28T09:47:22.732Z"
     },
     {
       "filePath": "src/main/java/com/example/transactionalsystemkotlinvue/runtime/EventPublisher.java",
@@ -336,6 +350,13 @@
       "checksum": "2fcb1cc8fd9de71f94118a212c0ac741c9c2828377317b55e925d8b9cd98f0b5",
       "feature": "features/kotlin_saga_coroutines.feature",
       "generatedAt": "2026-10-25T05:16:53.563Z"
+    },
+    {
+      "filePath": "src/main/java/com/example/transactionalsystemkotlinvue/runtime/Money.java",
+      "type": "test",
+      "checksum": "a0962f246dbdc4ef67fa44482ac0cd782c2cecb983989f1ad2d157967dc9f849",
+      "feature": "features/kotlin_saga_coroutines.feature",
+      "generatedAt": "2026-11-28T09:47:22.732Z"
     },
     {
       "filePath": "src/main/java/com/example/transactionalsystemkotlinvue/runtime/OutboxRelay.java",
@@ -361,9 +382,9 @@
     {
       "filePath": "src/main/java/com/example/transactionalsystemkotlinvue/runtime/RuntimeConfiguration.java",
       "type": "test",
-      "checksum": "2d65b9f5d7dc4d6ecbe6eaa09cc1f384b8cde820ec4462a81d8bd4fd3802cd68",
+      "checksum": "fad49c89aefbdfa7d583fa084107e3680dca3e98a33b5a400743c88354831c67",
       "feature": "features/kotlin_saga_coroutines.feature",
-      "generatedAt": "2026-10-25T05:16:53.563Z"
+      "generatedAt": "2026-11-28T09:47:22.732Z"
     },
     {
       "filePath": "src/main/java/com/example/transactionalsystemkotlinvue/runtime/SagaOrchestrator.java",
@@ -375,9 +396,9 @@
     {
       "filePath": "src/main/java/com/example/transactionalsystemkotlinvue/runtime/Schema.java",
       "type": "test",
-      "checksum": "b7937935f3717b36123bdbb3aaa0bd5720ae2d0bac5263f92aa1faeda7cda393",
+      "checksum": "423455fdeed77f3a6d279e5e22c46b06e0f3e26d3d53c9b0a345c6c5cf179b62",
       "feature": "features/kotlin_saga_coroutines.feature",
-      "generatedAt": "2026-11-26T12:42:32.145Z"
+      "generatedAt": "2026-11-28T09:47:22.732Z"
     },
     {
       "filePath": "src/main/java/com/example/transactionalsystemkotlinvue/runtime/Telemetry.java",
@@ -424,16 +445,23 @@
     {
       "filePath": "src/test/java/com/example/transactionalsystemkotlinvue/api/OrquestacionDeSagaConCorrutinasEnKotlinSpringBootHttpIntegrationTest.java",
       "type": "test",
-      "checksum": "35d828f602699bc007f0db17bb727e4146324483f405cb2b33bf40e62cb4d364",
+      "checksum": "c51738b8357edce3c9446274a186b72d43168d7183a8403441bda852f227935d",
       "feature": "features/kotlin_saga_coroutines.feature",
-      "generatedAt": "2026-10-25T05:16:53.563Z"
+      "generatedAt": "2026-11-28T09:47:22.732Z"
+    },
+    {
+      "filePath": "src/test/java/com/example/transactionalsystemkotlinvue/runtime/MoneyTest.java",
+      "type": "test",
+      "checksum": "3be0eb29a95976d12eb2fd02106f3dc54806031c47dab00bd7bb3618bfcfc468",
+      "feature": "features/kotlin_saga_coroutines.feature",
+      "generatedAt": "2026-11-28T09:47:22.732Z"
     },
     {
       "filePath": "src/test/java/com/example/transactionalsystemkotlinvue/runtime/RuntimeIntegrationTest.java",
       "type": "test",
-      "checksum": "6f64b00ef330f8c8530c3cb09b237e77c4419dd0df03a539b6b4d3ff0d98b5f1",
+      "checksum": "3cdf00b4c4a1001e9a2a7d2b316025da4653ea4c04cf21f049940c611c6c4bca",
       "feature": "features/kotlin_saga_coroutines.feature",
-      "generatedAt": "2026-11-26T12:42:32.145Z"
+      "generatedAt": "2026-11-28T09:47:22.732Z"
     },
     {
       "filePath": "src/test/kotlin/com/example/transactionalsystemkotlinvue/bdd/OrquestacionDeSagaConCorrutinasEnKotlinSpringBootSteps.kt",
