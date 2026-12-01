@@ -9,11 +9,11 @@ Project requiring structured implementation matching Gherkin specification.
 ## Decisions
 - **Architecture Style**: Monolith Architecture (MVC / Monolithic) (monolith)
 - **Primary Backend Language**: kotlin
-- **Backend Framework**: spring-boot (^10.3.0)
-- **ORM / Persistence**: kotlin-orm (@prisma/client@^5.10.0)
-- **Validation**: kotlin-val (zod@^3.22.4)
+- **Backend Framework**: spring-boot (Java 21 (Spring Boot 4.2))
+- **ORM / Persistence**: kotlin-orm (Spring Data JPA / Hibernate (Spring Boot BOM))
+- **Validation**: kotlin-val (jakarta.validation:jakarta.validation-api:3.1.0)
 - **Authentication**: jwt-bcrypt (bcrypt cost factor 12, JWT TTL 3600s)
-- **Backend Testing Framework**: kotlin-test (jest@^29.7.0, supertest@^6.3.4)
+- **Backend Testing Framework**: kotlin-test (org.testng:testng:7.10.2)
 - **Frontend Framework**: vue
 - **Frontend Language**: javascript
 - **Frontend Bundler**: vite

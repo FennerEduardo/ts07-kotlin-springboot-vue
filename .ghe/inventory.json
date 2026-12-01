@@ -1,11 +1,11 @@
 {
   "version": "2",
-  "cliVersion": "3.6.0",
+  "cliVersion": "3.7.0",
   "features": {
     "features/kotlin_saga_coroutines.feature": {
       "checksum": "3900f0e4788eebf7e1e867adea5e01de2a0a604d41485b58e82f63d518ecd0f8",
       "contracts": {
-        "contracts/kotlin-saga-coroutines/ADR-OrquestacionDeSagaConCorrutinasEnKotlinSpringBoot.md": "fe1bca171aff565ac5c85f54329b5e584a2efbec5328e455b5f0f3c388b14d30",
+        "contracts/kotlin-saga-coroutines/ADR-OrquestacionDeSagaConCorrutinasEnKotlinSpringBoot.md": "e63917d70c5bd0904354bfaa85f39674b3a49f4723f9b4b4b603b6aa3968e015",
         "contracts/kotlin-saga-coroutines/openapi.json": "01804488e10bddf8262ae8e227f19d419bdc083a9cec8f9f2e7b25e7c0fe1a8b",
         "openapi.json": "9e3077e466519a8f2c57cb6c99b0ca513d6e3f020cfdf022272179f822e88e38",
         "contracts/kotlin-saga-coroutines/asyncapi.json": "ea88f5296847815b4cf8b9f9f07c5b233c721fbfa120b2768e42310c920df135",
@@ -32,9 +32,9 @@
     {
       "filePath": "ADR-001-architecture-decisions.md",
       "type": "other",
-      "checksum": "fe1bca171aff565ac5c85f54329b5e584a2efbec5328e455b5f0f3c388b14d30",
+      "checksum": "e63917d70c5bd0904354bfaa85f39674b3a49f4723f9b4b4b603b6aa3968e015",
       "feature": "features/kotlin_saga_coroutines.feature",
-      "generatedAt": "2026-10-25T05:16:53.563Z"
+      "generatedAt": "2026-12-01T23:27:41.631Z"
     },
     {
       "filePath": "asyncapi.json",
@@ -46,16 +46,16 @@
     {
       "filePath": "build.gradle.kts",
       "type": "config",
-      "checksum": "1d36ae903a90199b33dcc1604aea90f0cbdfd1fe348ac469882029b38e400472",
+      "checksum": "5ac1217d819384dec60c57f732874483bf0e45c2e31ba238b95d20241731a8ee",
       "feature": "features/kotlin_saga_coroutines.feature",
-      "generatedAt": "2026-11-26T12:42:32.145Z"
+      "generatedAt": "2026-12-01T23:27:41.631Z"
     },
     {
       "filePath": "contracts/kotlin-saga-coroutines/ADR-OrquestacionDeSagaConCorrutinasEnKotlinSpringBoot.md",
       "type": "other",
-      "checksum": "fe1bca171aff565ac5c85f54329b5e584a2efbec5328e455b5f0f3c388b14d30",
+      "checksum": "e63917d70c5bd0904354bfaa85f39674b3a49f4723f9b4b4b603b6aa3968e015",
       "feature": "features/kotlin_saga_coroutines.feature",
-      "generatedAt": "2026-10-25T05:16:53.563Z"
+      "generatedAt": "2026-12-01T23:27:41.631Z"
     },
     {
       "filePath": "contracts/kotlin-saga-coroutines/asyncapi.json",
@@ -74,16 +74,16 @@
     {
       "filePath": "docker-compose.yml",
       "type": "config",
-      "checksum": "d053b9464272321e8ff92f1c8de8fd171d4205da0d9f929a4f74de77db1bc8c9",
+      "checksum": "f9480ed4f2dbe74cf61257f3f7efd7d290683c1bb055c8232e68afec4dfe810a",
       "feature": "features/kotlin_saga_coroutines.feature",
-      "generatedAt": "2026-11-03T13:48:43.083Z"
+      "generatedAt": "2026-12-01T23:27:41.631Z"
     },
     {
       "filePath": "Dockerfile",
       "type": "test",
-      "checksum": "74aea22250c16aabe73a82a15e993d4117819e7256c87eb4fee008491de70b71",
+      "checksum": "1bb5fe7348f7076a49ec8a1191934da606cd25f994c7a09cc77f9cfbb00abd8c",
       "feature": "features/kotlin_saga_coroutines.feature",
-      "generatedAt": "2026-10-25T05:16:53.563Z"
+      "generatedAt": "2026-12-01T23:27:41.631Z"
     },
     {
       "filePath": "features/kotlin_saga_coroutines.feature",
@@ -270,9 +270,9 @@
     {
       "filePath": "src/main/java/com/example/transactionalsystemkotlinvue/api/Problems.java",
       "type": "test",
-      "checksum": "64ff9c0deb47f8b87955055c76c2c3ca499d12115845285a02fc90f2f97ee714",
+      "checksum": "1ea26b849216fe25988d06714c52b2fc96a622b21bfc4bc4c93cf3a941432402",
       "feature": "features/kotlin_saga_coroutines.feature",
-      "generatedAt": "2026-11-28T09:47:22.732Z"
+      "generatedAt": "2026-12-01T23:27:41.631Z"
     },
     {
       "filePath": "src/main/java/com/example/transactionalsystemkotlinvue/auth/JwtTenantFilter.java",
