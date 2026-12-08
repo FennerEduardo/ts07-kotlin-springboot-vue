@@ -59,7 +59,7 @@ public class OrquestacionDeSagaConCorrutinasEnKotlinSpringBootController {
         @RequestAttribute(JwtTenantFilter.ANONYMOUS_ATTRIBUTE) Boolean anonymous,
         HttpServletRequest request
     ) throws SQLException {
-        if (anonymous && !false) return unauthorized(request);
+        if (anonymous) return unauthorized(request);
         Map<String, String> filters = new HashMap<>();
         query.forEach((k, v) -> { if (!k.equals("page") && !k.equals("size") && v != null && !v.isEmpty()) filters.put(k, v); });
         return ResponseEntity.ok(commands.list(tenantId, "OrquestacionDeSagaConCorrutinasEnKotlinSpringBoot", filters, parse(query.get("page"), 1), parse(query.get("size"), 20), caller));
@@ -74,7 +74,7 @@ public class OrquestacionDeSagaConCorrutinasEnKotlinSpringBootController {
         @RequestAttribute(JwtTenantFilter.ANONYMOUS_ATTRIBUTE) Boolean anonymous,
         HttpServletRequest request
     ) throws SQLException {
-        if (anonymous && !false) return unauthorized(request);
+        if (anonymous) return unauthorized(request);
         return commands.get(tenantId, "OrquestacionDeSagaConCorrutinasEnKotlinSpringBoot", id, caller)
             .<ResponseEntity<?>>map(ResponseEntity::ok)
             .orElseGet(() -> ContractExceptionHandlers.problem(request, 404, "OrquestacionDeSagaConCorrutinasEnKotlinSpringBoot " + id + " was not found", "NOT_FOUND", null));

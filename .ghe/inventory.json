@@ -6,8 +6,8 @@
       "checksum": "3900f0e4788eebf7e1e867adea5e01de2a0a604d41485b58e82f63d518ecd0f8",
       "contracts": {
         "contracts/kotlin-saga-coroutines/ADR-OrquestacionDeSagaConCorrutinasEnKotlinSpringBoot.md": "e63917d70c5bd0904354bfaa85f39674b3a49f4723f9b4b4b603b6aa3968e015",
-        "contracts/kotlin-saga-coroutines/openapi.json": "01804488e10bddf8262ae8e227f19d419bdc083a9cec8f9f2e7b25e7c0fe1a8b",
-        "openapi.json": "9e3077e466519a8f2c57cb6c99b0ca513d6e3f020cfdf022272179f822e88e38",
+        "contracts/kotlin-saga-coroutines/openapi.json": "0577a876f08ef81b302a84d106f1728a9aa66e23e4e22b24558e32c2259796e1",
+        "openapi.json": "fa4aca937277a68a0726a8b9b972c279248aa6fe6b10fbe6e5c326997fd5905f",
         "contracts/kotlin-saga-coroutines/asyncapi.json": "ea88f5296847815b4cf8b9f9f07c5b233c721fbfa120b2768e42310c920df135",
         "asyncapi.json": "c1a212da545f1d491a7829895167e503e54b53f9baf29998c5fb1fe621ea71c4",
         "orquestaciondesagaconcorrutinasenkotlinspringboot.contract.kt": "8cffa15ab20bc094e5316a66d6c0a8752b460120b180185ad60a6516cc2c6d5c"
@@ -46,9 +46,9 @@
     {
       "filePath": "build.gradle.kts",
       "type": "config",
-      "checksum": "5ac1217d819384dec60c57f732874483bf0e45c2e31ba238b95d20241731a8ee",
+      "checksum": "7c7d7685d5f295999350078c3bcb07b85911c9fb2117c4039687e7e1307d4889",
       "feature": "features/kotlin_saga_coroutines.feature",
-      "generatedAt": "2026-12-01T23:27:41.631Z"
+      "generatedAt": "2026-12-08T06:47:17.323Z"
     },
     {
       "filePath": "contracts/kotlin-saga-coroutines/ADR-OrquestacionDeSagaConCorrutinasEnKotlinSpringBoot.md",
@@ -67,9 +67,9 @@
     {
       "filePath": "contracts/kotlin-saga-coroutines/openapi.json",
       "type": "openapi",
-      "checksum": "01804488e10bddf8262ae8e227f19d419bdc083a9cec8f9f2e7b25e7c0fe1a8b",
+      "checksum": "0577a876f08ef81b302a84d106f1728a9aa66e23e4e22b24558e32c2259796e1",
       "feature": "features/kotlin_saga_coroutines.feature",
-      "generatedAt": "2026-11-28T09:47:22.732Z"
+      "generatedAt": "2026-12-08T06:47:17.323Z"
     },
     {
       "filePath": "docker-compose.yml",
@@ -116,9 +116,9 @@
     {
       "filePath": "frontend/src/api/auth.ts",
       "type": "test",
-      "checksum": "a4e7c3ed3379c028c1e83060f5f2ac72105a8ef10f632436928f5d7ce64e2151",
+      "checksum": "25b39a3ccd7ea110767045e3df94201b114a8b82bc69231f111954b366924bab",
       "feature": "features/kotlin_saga_coroutines.feature",
-      "generatedAt": "2026-11-26T12:42:32.145Z"
+      "generatedAt": "2026-12-08T06:47:17.323Z"
     },
     {
       "filePath": "frontend/src/api/orquestacion-de-saga-con-corrutinas-en-kotlin-spring-boot-client.test.ts",
@@ -151,9 +151,9 @@
     {
       "filePath": "frontend/src/components/SignInPanel.vue",
       "type": "test",
-      "checksum": "3a09942995cf4da8143ede6036a4b41a443537221f19c28e06fe3cd0b91a8e25",
+      "checksum": "3eeccef494442f6a7b992525bd5a7fdff5dfe654ec6964389ff12d7f9b492241",
       "feature": "features/kotlin_saga_coroutines.feature",
-      "generatedAt": "2026-11-26T12:42:32.145Z"
+      "generatedAt": "2026-12-08T06:47:17.323Z"
     },
     {
       "filePath": "frontend/src/env.d.ts",
@@ -165,9 +165,9 @@
     {
       "filePath": "frontend/src/main.ts",
       "type": "test",
-      "checksum": "38476017e761330da8c71fe3392261f18d39f2af1b7d62e322de85b90545a812",
+      "checksum": "1458ec434c56cdefb58893dc1625d9a62372eadb017e7a32d8de844457803626",
       "feature": "features/kotlin_saga_coroutines.feature",
-      "generatedAt": "2026-11-26T12:42:32.145Z"
+      "generatedAt": "2026-12-08T06:47:17.323Z"
     },
     {
       "filePath": "frontend/src/stores/orquestacion-de-saga-con-corrutinas-en-kotlin-spring-boot.store.test.ts",
@@ -193,16 +193,16 @@
     {
       "filePath": "frontend/vite.config.ts",
       "type": "test",
-      "checksum": "aedec4031f42c268137d160947bd8120b715b9a25f25302d57b41b0567a220f2",
+      "checksum": "4e6a56cad7f6c9e487b1875c8970ab0d03d2b8474af47aeb2813bc645a122bb3",
       "feature": "features/kotlin_saga_coroutines.feature",
-      "generatedAt": "2026-10-25T05:16:53.563Z"
+      "generatedAt": "2026-12-08T06:47:17.323Z"
     },
     {
       "filePath": "openapi.json",
       "type": "openapi",
-      "checksum": "9e3077e466519a8f2c57cb6c99b0ca513d6e3f020cfdf022272179f822e88e38",
+      "checksum": "fa4aca937277a68a0726a8b9b972c279248aa6fe6b10fbe6e5c326997fd5905f",
       "feature": "features/kotlin_saga_coroutines.feature",
-      "generatedAt": "2026-11-28T09:47:22.732Z"
+      "generatedAt": "2026-12-08T06:47:17.323Z"
     },
     {
       "filePath": "orquestaciondesagaconcorrutinasenkotlinspringboot.contract.kt",
@@ -263,9 +263,9 @@
     {
       "filePath": "src/main/java/com/example/transactionalsystemkotlinvue/api/OrquestacionDeSagaConCorrutinasEnKotlinSpringBootController.java",
       "type": "test",
-      "checksum": "f74449bcf343344476b5c895e5ccdd1f00c187f24dc0da342277bffdd31daa57",
+      "checksum": "2ec044d5611676c0523af7e88acc732abc9e91e969dcc97150fb0461a6880061",
       "feature": "features/kotlin_saga_coroutines.feature",
-      "generatedAt": "2026-11-28T09:47:22.732Z"
+      "generatedAt": "2026-12-08T06:47:17.323Z"
     },
     {
       "filePath": "src/main/java/com/example/transactionalsystemkotlinvue/api/Problems.java",
@@ -438,9 +438,9 @@
     {
       "filePath": "src/main/resources/application.properties",
       "type": "test",
-      "checksum": "770d8e5aed9ca3b0d8782074acfac542636dc0fa0c210a91ae1d6ca0df0de67d",
+      "checksum": "64ccab2f1feb7a9dbabd387789d984b945dcb8b1e263033686c41c9e1afb4ad8",
       "feature": "features/kotlin_saga_coroutines.feature",
-      "generatedAt": "2026-10-25T05:16:53.563Z"
+      "generatedAt": "2026-12-08T06:47:17.323Z"
     },
     {
       "filePath": "src/test/java/com/example/transactionalsystemkotlinvue/api/OrquestacionDeSagaConCorrutinasEnKotlinSpringBootHttpIntegrationTest.java",

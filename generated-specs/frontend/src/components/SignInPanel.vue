@@ -11,7 +11,6 @@ async function submit(): Promise<void> {
   error.value = null;
   try {
     user.value = (await signIn(email.value, password.value, { baseUrl: import.meta.env.VITE_API_URL ?? '' })).user;
-    location.reload();
   } catch (err) {
     error.value = err instanceof Error ? err.message : 'Sign-in failed';
   }
@@ -20,7 +19,6 @@ async function submit(): Promise<void> {
 function leave(): void {
   signOut();
   user.value = undefined;
-  location.reload();
 }
 </script>
 
