@@ -1,7 +1,6 @@
 package com.example.transactionalsystemkotlinvue.api;
 
 import com.example.transactionalsystemkotlinvue.domain.DomainValidationException;
-import com.example.transactionalsystemkotlinvue.runtime.AccountService;
 import com.example.transactionalsystemkotlinvue.runtime.Contracts;
 import jakarta.servlet.http.HttpServletRequest;
 import org.springframework.http.MediaType;
@@ -40,10 +39,5 @@ public class ContractExceptionHandlers {
     @ExceptionHandler(Contracts.NotFoundException.class)
     public ResponseEntity<Object> notFound(Contracts.NotFoundException e, HttpServletRequest request) {
         return problem(request, 404, String.valueOf(e.getMessage()), "NOT_FOUND", null);
-    }
-
-    @ExceptionHandler(AccountService.ConflictException.class)
-    public ResponseEntity<Object> conflict(AccountService.ConflictException e, HttpServletRequest request) {
-        return problem(request, 409, String.valueOf(e.getMessage()), "CONFLICT", null);
     }
 }
