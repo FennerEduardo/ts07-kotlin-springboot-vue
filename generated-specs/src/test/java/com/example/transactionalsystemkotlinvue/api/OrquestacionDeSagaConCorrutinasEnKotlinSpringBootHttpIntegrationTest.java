@@ -132,9 +132,9 @@ class OrquestacionDeSagaConCorrutinasEnKotlinSpringBootHttpIntegrationTest {
     }
 
     @Test
-    void mapsDomainValidationErrorsTo422() throws Exception {
+    void answers404ToAnUnknownCommand() throws Exception {
         String path = "/api/v1/orquestacion-de-saga-con-corrutinas-en-kotlin-spring-boot/" + UUID.randomUUID() + "/no_such_command";
-        assertEquals(422, post(path, Map.of("Authorization", bearer(Map.of(JwtTenantFilter.TENANT_CLAIM, "acme")))).statusCode());
+        assertEquals(404, post(path, Map.of("Authorization", bearer(Map.of(JwtTenantFilter.TENANT_CLAIM, "acme")))).statusCode());
     }
 
     @Test

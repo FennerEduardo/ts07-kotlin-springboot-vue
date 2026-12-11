@@ -1,6 +1,6 @@
 {
   "version": "2",
-  "cliVersion": "3.7.0",
+  "cliVersion": "3.8.0",
   "features": {
     "features/kotlin_saga_coroutines.feature": {
       "checksum": "3900f0e4788eebf7e1e867adea5e01de2a0a604d41485b58e82f63d518ecd0f8",
@@ -74,9 +74,9 @@
     {
       "filePath": "docker-compose.yml",
       "type": "config",
-      "checksum": "f9480ed4f2dbe74cf61257f3f7efd7d290683c1bb055c8232e68afec4dfe810a",
+      "checksum": "3bb2207be71ad0e85b30059d970d5472f93dee766289f557a4a838b3f5aab897",
       "feature": "features/kotlin_saga_coroutines.feature",
-      "generatedAt": "2026-12-01T23:27:41.631Z"
+      "generatedAt": "2026-12-11T01:42:30.242Z"
     },
     {
       "filePath": "Dockerfile",
@@ -212,32 +212,18 @@
       "generatedAt": "2026-10-25T05:16:53.563Z"
     },
     {
-      "filePath": "prompts/backend-agent.md",
+      "filePath": "prompts/kotlin-saga-coroutines/brief.md",
       "type": "prompt",
-      "checksum": "2f936f04eb0e565703ba76a1bee41377ece5d6a8b0aebbacf952e9d234b1cc05",
+      "checksum": "2308093d202c25e32151774425eb636ebe5e3aea3e4d5e65f13e9c24279b4ead",
       "feature": "features/kotlin_saga_coroutines.feature",
-      "generatedAt": "2026-10-25T05:16:53.563Z"
-    },
-    {
-      "filePath": "prompts/domain-agent.md",
-      "type": "prompt",
-      "checksum": "bff5a9dc19bc7722e45713c1751cafad1cd438e135c71deb55a239011d4ddc8d",
-      "feature": "features/kotlin_saga_coroutines.feature",
-      "generatedAt": "2026-10-25T05:16:53.563Z"
-    },
-    {
-      "filePath": "prompts/qa-agent.md",
-      "type": "prompt",
-      "checksum": "aa7088e18c7ab992d335cb0ff933f310dbe3f6aa87468d6cb97052f68c2bf350",
-      "feature": "features/kotlin_saga_coroutines.feature",
-      "generatedAt": "2026-10-25T05:16:53.563Z"
+      "generatedAt": "2026-12-11T01:42:30.242Z"
     },
     {
       "filePath": "seed.sql",
       "type": "fixture",
-      "checksum": "d0b15ecd1ebc2de77a36d1245fd01d5c572c1f49403108f1559e9a7d589b4177",
+      "checksum": "6bbb8a99cb880a142b67be9b1b302cc89ff56062caec2618cee1e244d5434d1f",
       "feature": "features/kotlin_saga_coroutines.feature",
-      "generatedAt": "2026-10-25T05:16:53.563Z"
+      "generatedAt": "2026-12-11T01:42:30.242Z"
     },
     {
       "filePath": "settings.gradle.kts",
@@ -305,9 +291,9 @@
     {
       "filePath": "src/main/java/com/example/transactionalsystemkotlinvue/runtime/CommandService.java",
       "type": "test",
-      "checksum": "7c73d6e37a57e5673e321399b85d0099b0f38436b2f1dc97edfddf399897243c",
+      "checksum": "7479bb8e6a429c3be508d4265e05b60e9b31879b70f9aae1588b77dfca13cb64",
       "feature": "features/kotlin_saga_coroutines.feature",
-      "generatedAt": "2026-12-08T17:43:44.268Z"
+      "generatedAt": "2026-12-11T01:42:30.242Z"
     },
     {
       "filePath": "src/main/java/com/example/transactionalsystemkotlinvue/runtime/ConnectionFactory.java",
@@ -438,9 +424,9 @@
     {
       "filePath": "src/test/java/com/example/transactionalsystemkotlinvue/api/OrquestacionDeSagaConCorrutinasEnKotlinSpringBootHttpIntegrationTest.java",
       "type": "test",
-      "checksum": "c51738b8357edce3c9446274a186b72d43168d7183a8403441bda852f227935d",
+      "checksum": "dea0e22c4c402946be169e0d15b3fdd4d68349633819a36fadafbe1d347dc5d4",
       "feature": "features/kotlin_saga_coroutines.feature",
-      "generatedAt": "2026-11-28T09:47:22.732Z"
+      "generatedAt": "2026-12-11T01:42:30.242Z"
     },
     {
       "filePath": "src/test/java/com/example/transactionalsystemkotlinvue/runtime/MoneyTest.java",
@@ -452,9 +438,9 @@
     {
       "filePath": "src/test/java/com/example/transactionalsystemkotlinvue/runtime/RuntimeIntegrationTest.java",
       "type": "test",
-      "checksum": "3cdf00b4c4a1001e9a2a7d2b316025da4653ea4c04cf21f049940c611c6c4bca",
+      "checksum": "d7a79e96792e86e850e6f1f5a72310e0a4e4bcb2a54f3a11068df821c3df73c9",
       "feature": "features/kotlin_saga_coroutines.feature",
-      "generatedAt": "2026-11-28T09:47:22.732Z"
+      "generatedAt": "2026-12-11T01:42:30.242Z"
     },
     {
       "filePath": "src/test/kotlin/com/example/transactionalsystemkotlinvue/bdd/OrquestacionDeSagaConCorrutinasEnKotlinSpringBootSteps.kt",
