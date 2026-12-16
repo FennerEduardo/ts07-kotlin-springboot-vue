@@ -1,4 +1,5 @@
 {
+  "$schema": "https://unpkg.com/gherkin-ai@3.8/schemas/state/inventory.schema.json",
   "version": "2",
   "cliVersion": "3.8.0",
   "features": {
@@ -18,9 +19,9 @@
     {
       "filePath": ".dockerignore",
       "type": "test",
-      "checksum": "ee21c5cdb3bf1a9909fe7b96fadbaf5ff168620c7aa1f2f77404493ccb5b5b22",
+      "checksum": "6287b5570462c00e2ff2a34c52bf5c83b5c32d7c0565421d40cb5322d58b104f",
       "feature": "features/kotlin_saga_coroutines.feature",
-      "generatedAt": "2026-10-25T05:16:53.563Z"
+      "generatedAt": "2026-12-16T03:44:02.888Z"
     },
     {
       "filePath": ".env.example",
@@ -214,9 +215,9 @@
     {
       "filePath": "prompts/kotlin-saga-coroutines/brief.md",
       "type": "prompt",
-      "checksum": "2308093d202c25e32151774425eb636ebe5e3aea3e4d5e65f13e9c24279b4ead",
+      "checksum": "6637e327dc30e0184a274a6c3df5de29b6a6f2de9818c799b12579fd2b085844",
       "feature": "features/kotlin_saga_coroutines.feature",
-      "generatedAt": "2026-12-11T01:42:30.242Z"
+      "generatedAt": "2026-12-16T03:44:02.888Z"
     },
     {
       "filePath": "seed.sql",
@@ -445,9 +446,9 @@
     {
       "filePath": "src/test/kotlin/com/example/transactionalsystemkotlinvue/bdd/OrquestacionDeSagaConCorrutinasEnKotlinSpringBootSteps.kt",
       "type": "test",
-      "checksum": "5f5c09ef224a594563e382292499a3806e8e2742fedfcc4b8d42a62d89784034",
+      "checksum": "e66cf88c5a3c17e8f185efd99bd454c605781987a780c20bf3610d68908bbcf4",
       "feature": "features/kotlin_saga_coroutines.feature",
-      "generatedAt": "2026-10-25T05:16:53.563Z"
+      "generatedAt": "2026-12-16T03:44:02.888Z"
     },
     {
       "filePath": "src/test/kotlin/com/example/transactionalsystemkotlinvue/bdd/RunCucumberTest.kt",
