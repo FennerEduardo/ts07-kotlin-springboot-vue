@@ -36,4 +36,5 @@ class OrquestacionDeSagaConCorrutinasEnKotlinSpringBootAggregateTest {
         assertFailsWith<DomainValidationException> { aggregate.processOrquestacionDeSagaConCorrutinasEnKotlinSpringBoot(OrquestacionDeSagaConCorrutinasEnKotlinSpringBootCommand("")) }
         assertTrue(aggregate.pendingEvents.isEmpty())
     }
+
 }
