@@ -1,7 +1,7 @@
 {
-  "$schema": "https://unpkg.com/gherkin-ai@3.8/schemas/state/inventory.schema.json",
+  "$schema": "https://unpkg.com/gherkin-ai@3.9/schemas/state/inventory.schema.json",
   "version": "2",
-  "cliVersion": "3.8.0",
+  "cliVersion": "3.9.0",
   "features": {
     "features/kotlin_saga_coroutines.feature": {
       "checksum": "3900f0e4788eebf7e1e867adea5e01de2a0a604d41485b58e82f63d518ecd0f8",
@@ -75,9 +75,9 @@
     {
       "filePath": "docker-compose.yml",
       "type": "config",
-      "checksum": "3bb2207be71ad0e85b30059d970d5472f93dee766289f557a4a838b3f5aab897",
+      "checksum": "e9a707513f8ed920ca31411d318106700054272271fb142dbacdf748ed0a6f5e",
       "feature": "features/kotlin_saga_coroutines.feature",
-      "generatedAt": "2026-12-11T01:42:30.242Z"
+      "generatedAt": "2026-12-24T15:21:47.671Z"
     },
     {
       "filePath": "Dockerfile",
@@ -215,9 +215,9 @@
     {
       "filePath": "prompts/kotlin-saga-coroutines/brief.md",
       "type": "prompt",
-      "checksum": "6637e327dc30e0184a274a6c3df5de29b6a6f2de9818c799b12579fd2b085844",
+      "checksum": "eb677c52afac062544a79c9992cca8e14a0a5d540578a1a0f79064162558dc79",
       "feature": "features/kotlin_saga_coroutines.feature",
-      "generatedAt": "2026-12-16T03:44:02.888Z"
+      "generatedAt": "2026-12-24T15:21:47.671Z"
     },
     {
       "filePath": "seed.sql",
@@ -306,9 +306,9 @@
     {
       "filePath": "src/main/java/com/example/transactionalsystemkotlinvue/runtime/Contracts.java",
       "type": "test",
-      "checksum": "e91fef310b38334a0b00a8739ba4e0ee1d19115b1b3a19daae79da5b8aa8a1ef",
+      "checksum": "0d0dc7afd9316f6b97fd8fa7081ef7cb892da8e76836c363755e661dac029bd8",
       "feature": "features/kotlin_saga_coroutines.feature",
-      "generatedAt": "2026-12-17T15:05:19.358Z"
+      "generatedAt": "2026-12-24T15:21:47.671Z"
     },
     {
       "filePath": "src/main/java/com/example/transactionalsystemkotlinvue/runtime/EventPublisher.java",
